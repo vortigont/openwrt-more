@@ -12,6 +12,7 @@ cdn.ngenix.net
 
 alfabank.ru
 avito.ru
+avito.st
 spb.ru
 dns-shop.ru
 ozon.ru
