@@ -70,26 +70,26 @@ done
 while IFS= read -r line
 do
   # generate nft list
-  echo "nftset=/${line}/4#inet#fw4#${pbr_table_intrus}" >> ${tmpdir}/intrus_nft_dnsmasq.conf
+  echo "nftset=/${line}/4#inet#fw4#${pbr_table_intrus}" >> ${tmpdir}/intrus_nft.conf
   # generate ipset list
-  echo "ipset=/${line}/${pbr_table_intrus}" >> ${tmpdir}/intrus_ipset_dnsmasq.conf
+  echo "ipset=/${line}/${pbr_table_intrus}" >> ${tmpdir}/intrus_ipset.conf
 done < "${tmpdir}/intrus_result"
 
-update_file "intrus_nft_dnsmasq.conf"
-update_file "intrus_ipset_dnsmasq.conf"
+update_file "intrus_nft.conf"
+update_file "intrus_ipset.conf"
 
 # generate dnsmasq conf files for extrus list
 ## IFS will remove all leading/trailing spaces!!!
 while IFS= read -r line
 do
   # generate nft list
-  echo "nftset=/${line}/4#inet#fw4#${pbr_table_extrus}" >> ${tmpdir}/extrus_nft_dnsmasq.conf
+  echo "nftset=/${line}/4#inet#fw4#${pbr_table_extrus}" >> ${tmpdir}/extrus_nft.conf
   # generate ipset list
-  echo "ipset=/${line}/${pbr_table_extrus}" >> ${tmpdir}/extrus_ipset_dnsmasq.conf
+  echo "ipset=/${line}/${pbr_table_extrus}" >> ${tmpdir}/extrus_ipset.conf
 done < "${tmpdir}/extrus_result"
 
-update_file "extrus_nft_dnsmasq.conf"
-update_file "extrus_ipset_dnsmasq.conf"
+update_file "extrus_nft.conf"
+update_file "extrus_ipset.conf"
 
 
 
@@ -104,14 +104,14 @@ for file in ${tmpdir}/extrus_domains_inc_rt*.txt; do
 
     while IFS= read -r line
     do
-    # generate nft list  extrus_nft_dnsmasq.conf
-    echo "nftset=/${line}/4#inet#fw4#${pbr_table_extrus}" >> ${tmpdir}/${item}_extrus_nft_dnsmasq.conf
+    # generate nft list  extrus_nft.conf
+    echo "nftset=/${line}/4#inet#fw4#${pbr_table_extrus}" >> ${tmpdir}/${item}_extrus_nft.conf
     # generate ipset list
-    echo "ipset=/${line}/${pbr_table_extrus}" >> ${tmpdir}/${item}_extrus_ipset_dnsmasq.conf
+    echo "ipset=/${line}/${pbr_table_extrus}" >> ${tmpdir}/${item}_extrus_ipset.conf
     done < "${file}"
 
-    update_file ${item}_extrus_nft_dnsmasq.conf
-    update_file ${item}_extrus_ipset_dnsmasq.conf
+    update_file ${item}_extrus_nft.conf
+    update_file ${item}_extrus_ipset.conf
 done
 
 
