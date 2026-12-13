@@ -3,7 +3,9 @@
 Here I keep my work-in-progress customizations and experimental builds for OpenWrt.
 Various router mods and notes.
 
-
+## owrt-ubi-installer
+A forked project with build scripts to generate all-in-ubi images and backups
+[owrt-ubi-installer](https://github.com/vortigont/owrt-ubi-installer)
 
 
 ## Routers

@@ -8,11 +8,11 @@ Release builds with suggested patches - [how-to](resize_mtd_layout.md)
 
 
 ## NAND memory chip
-
+```
 nand: device found, Manufacturer ID: 0xc2, Chip ID: 0xf1
 nand: Macronix MX30LF1G28AD
 nand: 128 MiB, SLC, erase size: 128 KiB, page size: 2048, OOB size: 128
-
+```
 
 ## Links
 
