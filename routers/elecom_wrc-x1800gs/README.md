@@ -4,8 +4,9 @@ Resize OpenWrt MTD/UBI layout for Elecom WRC-X1800GS
 
 Upstream pull request [25478](https://github.com/openwrt/openwrt/pull/25478) (pending)
 
-Release builds with suggested patches - [how-to](resize_mtd_layout.md)
-
+Release builds with suggested patches:
+ - [how-to](resize_mtd_layout.md)
+ - build rel [v25.12.6](https://github.com/vortigont/openwrt/releases/tag/rel_elecom_wrc-x1800gs_ubi_v25.12.6)
 
 ## NAND memory chip
 ```

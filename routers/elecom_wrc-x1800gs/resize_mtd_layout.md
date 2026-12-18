@@ -7,6 +7,7 @@ OpenWrt pull request [25478](https://github.com/openwrt/openwrt/pull/25478) (pen
 ## Release builds
 
 While PR is pending to upstream OpenWrt I can build release images with backported mtd layout patches.
+Image builds rel [v25.12.6](https://github.com/vortigont/openwrt/releases/tag/rel_elecom_wrc-x1800gs_ubi_v25.12.6)
 
 
 ### Step-by-step build v25.12.6
