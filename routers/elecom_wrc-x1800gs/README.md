@@ -6,7 +6,10 @@ Upstream pull request [25478](https://github.com/openwrt/openwrt/pull/25478) (pe
 
 Release builds with suggested patches:
  - [how-to](resize_mtd_layout.md)
- - build rel [v25.12.6](https://github.com/vortigont/openwrt/releases/tag/rel_elecom_wrc-x1800gs_ubi_v25.12.6)
+ - prebuild images [v25.12.7](https://github.com/vortigont/openwrt/releases/tag/rel_elecom_v25.12.7)
+ - prebuild images [v25.12.6](https://github.com/vortigont/openwrt/releases/tag/rel_elecom_wrc-x1800gs_ubi_v25.12.6)
+ - [Build steps](build.md)
+
 
 ## NAND memory chip
 ```
